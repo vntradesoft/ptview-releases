@@ -4,7 +4,7 @@
 [![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4)](https://dotnet.microsoft.com/)
 [![Docs](https://img.shields.io/badge/Docs-PTView%20Portal-2962FF)](https://docs.ptview.app/)
 
-Official distribution repository for **PtView Workstation** — a native `.NET 10` Windows desktop cryptocurrency charting workstation featuring a 60 FPS `DrawingVisual` WPF chart engine, multi-exchange real-time WebSocket streaming (`Binance`, `OKX`, `Bybit`), an integrated **ReAct AI Copilot & MCP Server**, and isolated out-of-process custom indicator plugins (`PTView.SDK`).
+Official distribution repository for **PtView Workstation** — a native `.NET 10` Windows desktop cryptocurrency charting, research, paper trading, and 24/7 bot execution workstation featuring a 60 FPS `DrawingVisual` WPF chart engine, dynamic multi-exchange real-time WebSocket streaming across a **29-exchange** `CryptoClients.Net` engine, **Crypto Screener & Market Heatmap**, **Volume Profile & Bar Replay**, **Paper Trading & Prop-Firm Challenge**, **Strategy Lab v2 & 24/7 Bot Console**, an integrated **ReAct AI Copilot & MCP Server (134 canonical tools)**, and isolated out-of-process plugins (`PTView.SDK v0.3.0`).
 
 ---
 
@@ -14,8 +14,8 @@ Visit the **[Releases](https://github.com/vntradesoft/ptview-releases/releases)*
 
 | Package | Description | Recommended For |
 |---|---|---|
-| **`PTViewWorkstation-win-Setup.exe`** | One-click user-scope Windows installer (`%LocalAppData%\PTViewWorkstation`, no Administrator rights required) with Desktop/Start Menu shortcuts and **Velopack background delta auto-updates**. | **Most Users (Recommended)** |
-| **`PTViewWorkstation-win-Portable.zip`** | Self-contained portable archive. Extract anywhere and launch `PTView.Desktop.exe`. | USB drives, sandboxed or restricted environments |
+| **`PTViewWorkstation-win-Setup.exe`** | One-click user-scope Windows installer (`%LocalAppData%\PTViewWorkstation`, no Administrator rights required) with Desktop/Start Menu shortcuts, bundled `PTView.PluginWorker.exe`, `PTView.ExecutionWorker.exe`, and `PTView.Mcp.exe`, and **Velopack background delta auto-updates**. | **Most Users (Recommended)** |
+| **`PTViewWorkstation-win-Portable.zip`** | Self-contained portable archive (includes Desktop, PluginWorker, ExecutionWorker CLI, and Stdio MCP server). Extract anywhere and launch `PTView.Desktop.exe`. | USB drives, sandboxed or restricted environments |
 | **`checksums-sha256.txt`** | SHA-256 verification hashes for every release artifact. | Integrity verification |
 
 ### System Requirements
@@ -28,8 +28,8 @@ Visit the **[Releases](https://github.com/vntradesoft/ptview-releases/releases)*
 ## Editions: Community vs. Pro (Unified Binary)
 
 PTView ships as a **single unified binary** — no separate downloads or reinstalls are needed to upgrade:
-- **28-Day Complimentary Pro Trial**: Automatically activated on first launch (unlimited indicators, 4-chart grid layouts, external `PTView.SDK` plugins, full ReAct AI Copilot & MCP automation, 50,000+ historical bars).
-- **Community Edition (Free Forever)**: Up to 2 concurrent charts per grid, up to 5 active indicators per chart, real-time Binance/OKX/Bybit feeds, and built-in drawing/analysis tools.
+- **28-Day Complimentary Pro Trial**: Automatically activated on first launch — unlimited indicators, 4-chart grid layouts, full **Crypto Screener & Market Heatmap**, **Volume Profile (`FRVP`/`VRVP`/`SVP`)**, **Bar Replay**, **Paper Trading & Prop-Firm Challenge**, **Strategy Lab v2 & 24/7 Multi-Bot Console**, external `PTView.SDK` plugins, full ReAct AI Copilot & **134 MCP tools**, and 50,000+ historical bars.
+- **Community Edition (Free Forever)**: Up to 2 concurrent charts per grid, up to 5 active indicators per chart, real-time multi-exchange feeds (29-exchange engine governed per region), Personal Watchlist, built-in drawing & Long/Short Position tools, starter Bar Replay & Paper Trading quotas, and Crypto Screener/Heatmap basics.
 
 See the **[Editions & Update Channels Guide](https://docs.ptview.app/editions-and-channels)** for full comparison details.
 
@@ -40,7 +40,7 @@ See the **[Editions & Update Channels Guide](https://docs.ptview.app/editions-an
 - **Stable Channel** (`vX.Y.Z`): Production-vetted releases recommended for daily live trading.
 - **Beta Channel** (`vX.Y.Z-beta.N`): Early-access pre-releases featuring new UI workflows, AI Copilot / MCP enhancements, and experimental indicators.
 
-To switch channels inside the app: **Settings (`Ctrl+,`) -> General -> Updates -> Select Channel (`Stable` / `Beta`) -> Check for Updates**.
+To switch channels inside the app: **Settings (`Ctrl+P` / `F2`) -> Updates -> Select Channel (`Stable` / `Beta`) -> Check for Updates**.
 
 ---
 
