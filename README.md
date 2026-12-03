@@ -25,13 +25,15 @@ Visit the **[Releases](https://github.com/vntradesoft/ptview-releases/releases)*
 
 ---
 
-## Editions: Community vs. Pro (Unified Binary)
+## 100% Free Full-Featured Desktop Workstation
 
-PTView ships as a **single unified binary** — no separate downloads or reinstalls are needed to upgrade:
-- **28-Day Complimentary Pro Trial**: Automatically activated on first launch — unlimited indicators, 4-chart grid layouts, full **Crypto Screener & Market Heatmap**, **Volume Profile (`FRVP`/`VRVP`/`SVP`)**, **Bar Replay**, **Paper Trading & Prop-Firm Challenge**, **Strategy Lab v2 & 24/7 Multi-Bot Console**, external `PTView.SDK` plugins, full ReAct AI Copilot & **134 MCP tools**, and 50,000+ historical bars.
-- **Community Edition (Free Forever)**: Up to 2 concurrent charts per grid, up to 5 active indicators per chart, real-time multi-exchange feeds (29-exchange engine governed per region), Personal Watchlist, built-in drawing & Long/Short Position tools, starter Bar Replay & Paper Trading quotas, and Crypto Screener/Heatmap basics.
+**PtView Workstation** ships as a **100% free, full-featured Windows desktop application** with zero paywalls, zero credit card requirements, and zero account login required:
+- Unlimited workspace tabs, up to 4 concurrent charts per grid (`2×2`), unlimited indicators, and 50,000+ historical bars per timeframe.
+- Full **Crypto Screener & Market Heatmap**, **Volume Profile (`FRVP`/`VRVP`/`SVP`)**, **Long/Short Position (`R:R`)**, and zero-lookahead **Bar Replay**.
+- Full **Paper Trading & Prop-Firm Challenge**, **Strategy Lab v2** (Portfolio Backtest, 2D Grid Optimizer, Walk-Forward, Monte Carlo), and **24/7 Multi-Bot Console**.
+- External `PTView.SDK` C# plugins, Breaking News AI, and the complete **ReAct AI Copilot & 134 MCP tools** suite.
 
-See the **[Editions & Update Channels Guide](https://docs.ptview.app/editions-and-channels)** for full comparison details.
+See the **[Release Channels & Packages Guide](https://docs.ptview.app/editions-and-channels)** for package details and update channel options.
 
 ---
 
