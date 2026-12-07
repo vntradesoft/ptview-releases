@@ -4,7 +4,7 @@
 [![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4)](https://dotnet.microsoft.com/)
 [![Docs](https://img.shields.io/badge/Docs-PTView%20Portal-2962FF)](https://docs.ptview.app/)
 
-Official distribution repository for **PtView Workstation** — a native `.NET 10` Windows desktop cryptocurrency charting, research, paper trading, and 24/7 bot execution workstation featuring a 60 FPS `DrawingVisual` WPF chart engine, dynamic multi-exchange real-time WebSocket streaming across a **29-exchange** `CryptoClients.Net` engine, **Crypto Screener & Market Heatmap**, **Volume Profile & Bar Replay**, **Paper Trading & Prop-Firm Challenge**, **Strategy Lab v2 & 24/7 Bot Console**, an integrated **ReAct AI Copilot & MCP Server (134 canonical tools)**, and isolated out-of-process plugins (`PTView.SDK v0.3.0`).
+Official distribution repository for **PtView Workstation** — a native `.NET 10` Windows desktop cryptocurrency charting, orderflow, derivatives, research, paper trading, and 24/7 bot execution workstation featuring a 60 FPS `DrawingVisual` WPF chart engine, flexible **1–16 multi-chart grids**, **Footprint & TPO Market Profile Orderflow**, **Derivatives Market Pulse & Funding Matrix**, dynamic multi-exchange real-time WebSocket streaming across a **29-exchange** `CryptoClients.Net` engine, **Crypto Screener & Market Heatmap**, **Volume Profile & Bar Replay**, **Paper Trading & Prop-Firm Challenge**, **Strategy Lab v2 & 24/7 Bot Console**, an integrated **ReAct AI Copilot & MCP Server (162 canonical tools)**, and isolated out-of-process plugins (`PTView.SDK v0.4.0`).
 
 ---
 
@@ -28,10 +28,10 @@ Visit the **[Releases](https://github.com/vntradesoft/ptview-releases/releases)*
 ## 100% Free Full-Featured Desktop Workstation
 
 **PtView Workstation** ships as a **100% free, full-featured Windows desktop application** with zero paywalls, zero credit card requirements, and zero account login required:
-- Unlimited workspace tabs, up to 4 concurrent charts per grid (`2×2`), unlimited indicators, and 50,000+ historical bars per timeframe.
-- Full **Crypto Screener & Market Heatmap**, **Volume Profile (`FRVP`/`VRVP`/`SVP`)**, **Long/Short Position (`R:R`)**, and zero-lookahead **Bar Replay**.
+- Unlimited workspace tabs, flexible **1–16 multi-chart grids**, **Footprint & TPO Orderflow**, **CVD & DOM Liquidity Walls**, **Derivatives Market Pulse & Funding Matrix**, unlimited indicators, and 50,000+ historical bars per timeframe.
+- Full **Crypto Screener & Market Heatmap**, **Volume Profile (`FRVP`/`VRVP`/`SVP` + True-Tick/Delta)**, **Anchored VWAP & Drawing Alerts**, **Long/Short Position (`R:R`)**, and zero-lookahead **Bar Replay**.
 - Full **Paper Trading & Prop-Firm Challenge**, **Strategy Lab v2** (Portfolio Backtest, 2D Grid Optimizer, Walk-Forward, Monte Carlo), and **24/7 Multi-Bot Console**.
-- External `PTView.SDK` C# plugins, Breaking News AI, and the complete **ReAct AI Copilot & 134 MCP tools** suite.
+- External `PTView.SDK v0.4.0` C# plugins, Breaking News AI, and the complete **ReAct AI Copilot & 162 MCP tools** suite.
 
 See the **[Release Channels & Packages Guide](https://docs.ptview.app/editions-and-channels)** for package details and update channel options.
 
